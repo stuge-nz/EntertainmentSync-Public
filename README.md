@@ -1,1 +1,1 @@
-Ruru.TV stable entry for existing EntertainmentSync Home clients. No catalogue, artwork or protected releases are stored here.
+This GitHub Pages site shows a bookmark update notice for legacy EntertainmentSync Home links. The notice links to the current Ruru.TV address. The repository contains only the public landing page and its fallback.
